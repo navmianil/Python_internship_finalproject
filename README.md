@@ -1,38 +1,19 @@
-# Python Internship – Final Mini Project
+Python Internship – Final Projects
 
-## About the Project
-This repository contains my Python internship final mini-project, covering data analysis and machine learning.
+This repository contains my two Python Internship Final Projects.
 
-## Project Components
+Project 1 – Mini Project
 
-### 1. Marvel Movies – Exploratory Data Analysis (EDA)
-- Data exploration
-- Data cleaning
-- Data visualization
+Notebook: MiniProject_STUDENT.ipynb
 
-### 2. Food Delivery – Regression
-- Data preprocessing
-- Regression model development
-- Model evaluation
+Final submission: submissions_Navmi.csv
 
-### 3. Food Delivery – Classification
-- Data preprocessing
-- Classification model development
-- Model evaluation
+Includes Marvel Movies Analysis and Food Delivery Prediction.
 
-## Technologies Used
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Jupyter Notebook
+Project 2 – Supervised Learning
 
-## Files
-- `MiniProject_STUDENT.ipynb` – Main project notebook
-- `MiniProject_Questions.pdf` – Project questions
-- CSV files – Project datasets
+Notebook: Lesson_Supervised_STUDENT.ipynb
 
-## Author
-Python Internship Student
+Final submission: submissions_NAME.csv
+
+Includes data preprocessing, regression, classification and model evaluation.
